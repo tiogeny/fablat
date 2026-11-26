@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>fab.lat — Red Latinoamericana de Fab Labs</title>
+  <meta name="description" content="fab.lat es la red descentralizada que conecta a los laboratorios de fabricación digital (Fab Labs) de América Latina y el Caribe para transformar tecnología en impacto local." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="fab.lat inicio">
+        <svg class="brand-mark" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="2" y="2" width="12" height="12" rx="3" fill="#E85D2A" />
+          <rect x="18" y="2" width="12" height="12" rx="6" fill="#1A6B54" />
+          <rect x="2" y="18" width="12" height="12" rx="6" fill="#2457F5" />
+          <path d="M18 24C18 20.6863 20.6863 18 24 18H30V24C30 27.3137 27.3137 30 24 30C20.6863 30 18 27.3137 18 24Z" fill="#111315" />
+        </svg>
+        <span class="brand-name">fab<span class="brand-dot">.</span>lat</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#manifiesto">Manifiesto</a>
+        <a href="#nodos">Nodos</a>
+        <a href="#iniciativas">Iniciativas</a>
+        <a href="#pilares">Impacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#unete" class="btn btn-primary btn-sm">Únete a la red</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#manifiesto">Manifiesto</a>
+      <a href="#nodos">Nodos</a>
+      <a href="#iniciativas">Iniciativas</a>
+      <a href="#pilares">Impacto</a>
+      <a href="#unete" class="btn btn-primary">Únete a la red</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>RED LATINOAMERICANA DE FAB LABS · MIT CBA</span>
+          </div>
+          <h1>Fabricamos el futuro desde América Latina.</h1>
+          <p class="hero-lead">
+            Conectamos laboratorios de fabricación digital, comunidades maker, universidades y saberes ancestrales desde México hasta la Patagonia para democratizar la tecnología y crear soluciones con identidad propia.
+          </p>
+          <div class="hero-cta">
+            <a href="#nodos" class="btn btn-primary">Explorar nodos regionales</a>
+            <a href="#iniciativas" class="btn btn-outline">Ver iniciativas</a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Estadísticas de la red">
+            <div class="metric">
+              <span class="metric-value">16+</span>
+              <span class="metric-label">Países conectados</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value">80+</span>
+              <span class="metric-label">Fab Labs activos</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value">2011</span>
+              <span class="metric-label">Origen en Lima, PE</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="visual-frame">
+            <img src="assets/hero-fablab.jpg" alt="Laboratorio de fabricación digital latinoamericano con CNC, impresoras 3D y diseñadores colaborando" loading="eager" />
+            <div class="visual-badge">
+              <span class="mono-tag">LATAM // OPEN HARDWARE</span>
+              <p>Aprender haciendo: del diseño paramétrico y la biofabricación al territorio real.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ticker / Philosophy Strip -->
+    <section class="manifesto-strip" id="manifiesto">
+      <div class="container manifesto-grid">
+        <div class="manifesto-title">
+          <span class="mono-label">01 / FILOSOFÍA</span>
+          <h2>De «hacer casi cualquier cosa» a resolver lo que importa aquí.</h2>
+        </div>
+        <div class="manifesto-body">
+          <p>
+            Inspirada en la red global del <strong>Center for Bits and Atoms (MIT)</strong>, <strong>fab.lat</strong> articula de manera horizontal a investigadores, artesanos, docentes, estudiantes y emprendedores de toda Latinoamérica y el Caribe.
+          </p>
+          <p>
+            No importamos tecnología de forma pasiva: la adaptamos a nuestras geografías, materiales locales y desafíos sociales, combinando corte láser, fresado CNC, electrónica abierta e impresión 3D con economía circular.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Nodes Directory -->
+    <section class="nodes-section" id="nodos">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="mono-label">02 / TERRITORIO EN RED</span>
+            <h2>Nodos de fabricación digital en la región</h2>
+          </div>
+          <p class="section-desc">
+            Explora los países y nodos que dan vida a la red. Cada laboratorio opera de forma autónoma y comparte conocimiento abierto con el resto del continente.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filtrar nodos por subregión">
+          <button class="filter-btn active" data-region="all" role="tab" aria-selected="true">Toda Latinoamérica</button>
+          <button class="filter-btn" data-region="andina" role="tab" aria-selected="false">Región Andina</button>
+          <button class="filter-btn" data-region="norte" role="tab" aria-selected="false">Norte y Centroamérica</button>
+          <button class="filter-btn" data-region="sur" role="tab" aria-selected="false">Cono Sur y Brasil</button>
+        </div>
+
+        <div class="nodes-grid" id="nodesGrid">
+          <!-- Populated cleanly in HTML and interactive via JS -->
+          <article class="node-card" data-region="andina">
+            <div class="node-top">
+              <span class="node-code">PE // LIM · CUS · IQ</span>
+              <span class="node-status">Nodo Fundador</span>
+            </div>
+            <h3>Perú</h3>
+            <p>Cuna de Fab Lat (2011). Referente en biofabricación amazónica, Floating Fab Lab, Fab Craft andino y educación pública STEAM.</p>
+            <div class="node-tags">
+              <span>Fab Lab Perú</span>
+              <span>PUCP</span>
+              <span>Floating Fab</span>
+            </div>
+          </article>
+
+          <article class="node-card" data-region="norte">
+            <div class="node-top">
+              <span class="node-code">MX // CDMX · PUE · MTY</span>
+              <span class="node-status">Alta densidad</span>
+            </div>
+            <h3>México</h3>
+            <p>Ecosistema vibrante que conecta universidades, diseño industrial, manufactura avanzada e innovación social comunitaria.</p>
+            <div class="node-tags">
+              <span>Fab Lab Puebla</span>
+              <span>CDMX</span>
+              <span>Fab Academy</span>
+            </div>
+          </article>
+
+          <article class="node-card" data-region="andina">
+            <div class="node-top">
+              <span class="node-code">CO // MDE · BOG · CAL</span>
+              <span class="node-status">Innovación urbana</span>
+            </div>
+            <h3>Colombia</h3>
+            <p>Laboratorios ciudadanos enfocados en paz territorial, urbanismo táctico, prótesis de bajo costo y economías creativas.</p>
+            <div class="node-tags">
+              <span>Medellín</span>
+              <span>Bogotá</span>
+              <span>Fab Women</span>
+            </div>
+          </article>
+
+          <article class="node-card" data-region="sur">
+            <div class="node-top">
+              <span class="node-code">BR // SP · RJ · AM</span>
+              <span class="node-status">Red continental</span>
+            </div>
+            <h3>Brasil</h3>
+            <p>Red pública y universitaria de gran escala, desde laboratorios ciudadanos municipales hasta investigación en biomateriales.</p>
+            <div class="node-tags">
+              <span>São Paulo</span>
+              <span>Garagem Fab</span>
+              <span>Insper</span>
+            </div>
+          </article>
+
+          <article class="node-card" data-region="sur">
+            <div class="node-top">
+              <span class="node-code">CL // SCL · VAL · CON</span>
+              <span class="node-status">Hardware & Agro</span>
+            </div>
+            <h3>Chile</h3>
+            <p>Proyectos de arquitectura en madera paramétrica, robótica educativa, sensores ambientales y emprendimiento de base tecnológica.</p>
+            <div class="node-tags">
+              <span>Fab Lab Santiago</span>
+              <span>U. de Chile</span>
+              <span>Austral</span>
+            </div>
+          </article>
+
+          <article class="node-card" data-region="andina">
+            <div class="node-top">
+              <span class="node-code">EC // UIO · GYE · CUE</span>
+              <span class="node-status">Diseño & Cultura</span>
+            </div>
+            <h3>Ecuador</h3>
+            <p>Integración de fabricación digital con arquitectura sostenible, cerámica, textiles y formación universitaria interdisciplinaria.</p>
+            <div class="node-tags">
+              <span>Quito</span>
+              <span>Cuenca</span>
+              <span>Zoi</span>
+            </div>
+          </article>
+
+          <article class="node-card" data-region="sur">
+            <div class="node-top">
+              <span class="node-code">AR // BUE · COR · MDZ</span>
+              <span class="node-status">Cultura Maker</span>
+            </div>
+            <h3>Argentina</h3>
+            <p>Comunidad activa en diseño abierto, electrónica libre, ayudas técnicas para discapacidad y proyectos de economía circular.</p>
+            <div class="node-tags">
+              <span>Buenos Aires</span>
+              <span>Córdoba</span>
+              <span>Mendoza</span>
+            </div>
+          </article>
+
+          <article class="node-card" data-region="norte">
+            <div class="node-top">
+              <span class="node-code">CR // SJO · HER</span>
+              <span class="node-status">Bio & Educación</span>
+            </div>
+            <h3>Costa Rica</h3>
+            <p>Pioneros en sostenibilidad, biomateriales tropicales y formación docente en fabricación digital para Centroamérica.</p>
+            <div class="node-tags">
+              <span>San José</span>
+              <span>Fab Lat Kids</span>
+              <span>Veritas</span>
+            </div>
+          </article>
+
+          <article class="node-card" data-region="sur">
+            <div class="node-top">
+              <span class="node-code">UY // MVD</span>
+              <span class="node-status">Diseño & Ciudad</span>
+            </div>
+            <h3>Uruguay</h3>
+            <p>Laboratorios abiertos dedicados a mobiliario urbano, tecnología cívica, prototipado rápido y educación técnica.</p>
+            <div class="node-tags">
+              <span>Montevideo</span>
+              <span>UTEC</span>
+              <span>Open Design</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Initiatives Showcase -->
+    <section class="initiatives-section" id="iniciativas">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="mono-label">03 / INICIATIVAS REGIONALES</span>
+            <h2>Proyectos que trascienden las paredes del laboratorio</h2>
+          </div>
+          <p class="section-desc">
+            Programas colaborativos nacidos en América Latina que conectan a múltiples países en torno a desafíos comunes.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Featured Card -->
+          <article class="bento-card bento-featured">
+            <div class="bento-media">
+              <img src="assets/floating-fab.jpg" alt="Floating Fab Lab en la Amazonía" loading="lazy" />
+            </div>
+            <div class="bento-content">
+              <span class="badge badge-emerald">AMAZONÍA · MOVILIDAD</span>
+              <h3>Floating Fab Lab</h3>
+              <p>
+                Un laboratorio fluvial impulsado por energía solar que navega por la cuenca amazónica llevando impresoras 3D, corte láser, electrónica y biología sintética a comunidades ribereñas aisladas.
+              </p>
+              <ul class="bento-points">
+                <li>Monitoreo ambiental participativo</li>
+                <li>Biofabricación con insumos locales</li>
+                <li>Educación STEAM itinerante</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <span class="badge badge-orange">INFANCIA Y JUVENTUD</span>
+            <h3>Fab Lat Kids</h3>
+            <p>
+              Talleres transfronterizos donde niñas, niños y adolescentes diseñan, programan y fabrican sus propios inventos, cultivando pensamiento crítico y alfabetización tecnológica temprana.
+            </p>
+            <span class="card-footer-tag">40+ talleres simultáneos</span>
+          </article>
+
+          <article class="bento-card">
+            <span class="badge badge-cobalt">LIDERAZGO FEMENINO</span>
+            <h3>Fab Women</h3>
+            <p>
+              Red de mentoría, diseño y emprendimiento tecnológico que impulsa a mujeres latinoamericanas a liderar laboratorios, proyectos de hardware y toma de decisiones en ciencia y tecnología.
+            </p>
+            <span class="card-footer-tag">Comunidad regional</span>
+          </article>
+
+          <article class="bento-card">
+            <span class="badge badge-dark">SABERES ANCESTRALES</span>
+            <h3>Fab Craft</h3>
+            <p>
+              Diálogo respetuoso entre técnicas milenarias —tejido, cerámica, talla en madera— y herramientas de fabricación digital para crear piezas contemporáneas con valor cultural agregado.
+            </p>
+            <span class="card-footer-tag">Artesanía + CNC & Láser</span>
+          </article>
+
+          <article class="bento-card">
+            <span class="badge badge-emerald">ARQUITECTURA SOCIAL</span>
+            <h3>Fab Vivienda</h3>
+            <p>
+              Prototipado de módulos habitacionales sustentables, mobiliario de emergencia y estructuras ensamblables con madera local para responder a crisis climáticas y déficit urbano.
+            </p>
+            <span class="card-footer-tag">Diseño paramétrico abierto</span>
+          </article>
+
+          <article class="bento-card bento-wide-accent">
+            <div class="bento-wide-inner">
+              <div>
+                <span class="badge badge-light">FORMACIÓN DISTRIBUTIVA · MIT</span>
+                <h3>Fab Academy en Latinoamérica</h3>
+                <p>
+                  El programa intensivo «How to Make Almost Anything» impartido de manera distribuida en los nodos de fab.lat: diseño CAD, electrónica, programación embebida, mecanizado y desarrollo de proyectos reales en 20 semanas.
+                </p>
+              </div>
+              <a href="#unete" class="btn btn-light">Consultar sedes 2027</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact Pillars -->
+    <section class="pillars-section" id="pilares">
+      <div class="container">
+        <div class="pillars-header">
+          <span class="mono-label">04 / CÓMO TRABAJAMOS</span>
+          <h2>Un modelo distribuido basado en la Carta Fab</h2>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-item">
+            <div class="pillar-num">01</div>
+            <h3>Conocimiento abierto</h3>
+            <p>Documentamos cada prototipo, archivo de corte, esquema electrónico y metodología bajo licencias abiertas para que cualquier laboratorio pueda replicarlo y mejorarlo.</p>
+          </div>
+          <div class="pillar-item">
+            <div class="pillar-num">02</div>
+            <h3>Mover bits, no átomos</h3>
+            <p>Compartimos diseños digitales a través de la red y fabricamos localmente con materiales de cada territorio, reduciendo la huella logística y fortaleciendo la industria local.</p>
+          </div>
+          <div class="pillar-item">
+            <div class="pillar-num">03</div>
+            <h3>Encuentros Fab Lat Fest</h3>
+            <p>Cada año la comunidad se reúne en distintas ciudades del continente para co-crear proyectos de impacto, intercambiar investigaciones y fortalecer la red humana.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Join / Contact Section -->
+    <section class="join-section" id="unete">
+      <div class="container join-grid">
+        <div class="join-info">
+          <span class="mono-label">05 / CONECTA CON LA RED</span>
+          <h2>¿Quieres abrir un Fab Lab o sumar tu proyecto a fab.lat?</h2>
+          <p>
+            Ya seas una universidad, un municipio, un colectivo maker o un investigador independiente, puedes vincular tu iniciativa con los nodos de tu país y participar en nuestros grupos de trabajo.
+          </p>
+          <div class="join-checklist">
+            <div class="check-item">
+              <span class="check-icon" aria-hidden="true">→</span>
+              <span>Asesoría para equipar y certificar un nuevo Fab Lab</span>
+            </div>
+            <div class="check-item">
+              <span class="check-icon" aria-hidden="true">→</span>
+              <span>Participación en Fab Lat Kids, Fab Women o Fab Craft</span>
+            </div>
+            <div class="check-item">
+              <span class="check-icon" aria-hidden="true">→</span>
+              <span>Alianzas académicas y convocatorias regionales</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="join-form-card">
+          <form id="joinForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Nombre completo</label>
+                <input type="text" id="name" name="name" placeholder="Ej. Camila Rojas" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" placeholder="camila@ejemplo.org" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="country">País</label>
+                <select id="country" name="country" required>
+                  <option value="">Selecciona un país</option>
+                  <option value="Argentina">Argentina</option>
+                  <option value="Bolivia">Bolivia</option>
+                  <option value="Brasil">Brasil</option>
+                  <option value="Chile">Chile</option>
+                  <option value="Colombia">Colombia</option>
+                  <option value="Costa Rica">Costa Rica</option>
+                  <option value="Ecuador">Ecuador</option>
+                  <option value="México">México</option>
+                  <option value="Perú">Perú</option>
+                  <option value="Uruguay">Uruguay</option>
+                  <option value="Otro">Otro país de la región</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="interest">Área de interés</label>
+                <select id="interest" name="interest" required>
+                  <option value="Vincular un Fab Lab">Vincular un Fab Lab</option>
+                  <option value="Fab Lat Kids / Educación">Fab Lat Kids / Educación</option>
+                  <option value="Fab Women">Fab Women</option>
+                  <option value="Fab Craft / Biofabricación">Fab Craft / Biofabricación</option>
+                  <option value="Fab Academy">Fab Academy</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Cuéntanos brevemente tu iniciativa</label>
+              <textarea id="message" name="message" rows="3" placeholder="¿Qué laboratorio representas o qué te gustaría construir en red?" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Enviar solicitud a fab.lat</button>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand">
+          <svg class="brand-mark" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="2" y="2" width="12" height="12" rx="3" fill="#E85D2A" />
+            <rect x="18" y="2" width="12" height="12" rx="6" fill="#1A6B54" />
+            <rect x="2" y="18" width="12" height="12" rx="6" fill="#2457F5" />
+            <path d="M18 24C18 20.6863 20.6863 18 24 18H30V24C30 27.3137 27.3137 30 24 30C20.6863 30 18 27.3137 18 24Z" fill="#FFFFFF" />
+          </svg>
+          <span class="brand-name">fab<span class="brand-dot">.</span>lat</span>
+        </div>
+        <p>Red Latinoamericana de Laboratorios de Fabricación Digital. Nodo regional de la red global Fab Lab.</p>
+      </div>
+
+      <div class="footer-links">
+        <div>
+          <h4>Red</h4>
+          <a href="#manifiesto">Manifiesto</a>
+          <a href="#nodos">Directorio de nodos</a>
+          <a href="#pilares">Carta Fab</a>
+        </div>
+        <div>
+          <h4>Programas</h4>
+          <a href="#iniciativas">Floating Fab Lab</a>
+          <a href="#iniciativas">Fab Lat Kids</a>
+          <a href="#iniciativas">Fab Women</a>
+          <a href="#iniciativas">Fab Academy</a>
+        </div>
+        <div>
+          <h4>Comunidad</h4>
+          <a href="https://fablabs.io" target="_blank" rel="noopener noreferrer">fablabs.io</a>
+          <a href="#unete">Sumar laboratorio</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 fab.lat — Fabricación digital abierta desde América Latina.</span>
+      <span class="mono-tag">CC BY-SA 4.0 · OPEN KNOWLEDGE</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
